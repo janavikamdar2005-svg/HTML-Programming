@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo classes </title>
+    <style>
+        .p:link{
+            background-color: black;
+        }
+        .p:visited{
+            background-color: aquamarine;
+        }
+        .p1:link{
+            color: pink;
+        }
+        .p1:visited{
+            background-color: brown;
+        }
+        button:hover{
+            transform: scale(2);
+        }
+        p::first-letter{
+            color: blue;
+        }
+        p::first-line{
+            color: blueviolet;
+            background-color: brown;
+            font-size: larger;
+            font-style: italic;
+        }
+        p::selection{
+            color: cyan;
+            background-color: antiquewhite;
+            font-size: smaller;
+        }
+        p::grammar-error{
+            color: red;
+            background-color: yellow;
+        }
+        input:enabled{
+            background-color: aquamarine;
+            color: rgb(200, 219, 26);
+            border-radius: 45px;
+            font-style: italic;
+        }
+        input:disabled{
+            background-color: black;
+        }
+        input:placeholder{
+            color: brown;
+        }
+
+
+    </style>
+</head>
+<body>
+    <a href="home.html" class="home">Home</a>
+    <input type="color" class="color">
+   <input type="text" placeholder="enter value"> 
+   <button>home</button>
+   <a href="image/car.jpg" class="p">Image</a>
+   <a href="image/image2.jpg" class="p1">Image1</a>
+   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod hic asperiores atque inventore tempora nulla, consequuntur iure quis vel quos beatae repellendus expedita harum suscipit! A totam provident, repellendus rem id voluptate corporis asperiores dicta possimus labore minima ad consequuntur eveniet fugiat facilis mollitia, doloremque tenetur iure molestiae aperiam quas. Odio quae dolore, asperiores earum repellat corporis. Adipisci asperiores labore quis, necessitatibus suscipit pariatur? Unde quo ratione maxime rerum, esse expedita fuga atque dolor quas consectetur possimus temporibus. Quae itaque soluta, magni ut perferendis debitis quis aut delectus excepturi officiis sint. Alias eveniet fuga hic facilis expedita voluptatem voluptatum quae.</p>
+   
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formbootstrap</title>
+</head>
+<body>
+    <form action="">
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                    <label class=" form-label">Name</label>
+                    <input type="text" placeholder="Enter your name" class="form-control">
+
+                    <label class="form-label" for="email1">Email</label>
+                    <input id="email1" type="email" placeholder="Enter Your Email" class="form-control form-control-plaintext " value="example@gmail.com">
+                      <div class=" form-text" id="emailhelp">emailhelp</div>
+                      <label class="form-label">password</label>
+                      <input type="password" placeholder="Enter Your Password" class="form-control" maxlength="20" minlength="8">
+                      <div class="form-text">Password must be 8 characters only</div>
+                      <label class="form-label">Color</label>
+                      <input type="color" class="form-control form-control-color" value="purple">
+                      <label class="form-label">Range</label>
+                      <input type="range" class="form-control form-range">
+                      <label class="form-label">Language</label>
+                      <div class="form-check">
+                        <input type="checkbox" class="form-check-input">
+                          <label class=" form-check-label">java</label>
+                      </div>
+                      <div class="form-check">
+                        <input type="checkbox" class=" form-check-input">
+                        <label class="form-check-label">python</label>
+                      </div>
+                </div>
+                <label for="">Gender</label>
+                <div class="form-check">
+                    <input type="radio" class=" form-check-input">
+                    <label class=" form-check-label">Male</label>
+                </div>
+                <div class="form-check">
+                    <input type="radio" class="form-check-input">
+                    <label class=" form-check-label">Female</label>
+                </div>
+                <input type="radio">
+                <div class="col-6">
+                    <div class="mb-3">
+                        <label class=" form-label">Role</label>
+                        <select class=" form-label" id="roleselect" required>
+                            <option value="0">Select Content</option>
+                            <option value="1">Developer</option>
+                            <option value="2">Designer</option>
+                            <option value="3">Manager</option>
+                        </select>
+                    </div>
+                    <input type="text" class="form-control form-control-lg" placeholder="lg">
+                    <input type="text" class="form-control" placeholder="md" disabled>
+                    <input type="text" class="form-control form-control-sm" placeholder="sm" aria-placeholder="sm" readonly>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </div>
+        </div>
+    </form>
+</body>
+</html>
