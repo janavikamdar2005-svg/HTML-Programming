@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>DataTypes</title>
+</head>
+
+<body>
+
+   <script>
+      // primitive data type 1-number
+      let marks = 50
+      console.log(marks)
+      console.log(typeof (marks))
+
+      let num = 25
+      console.log(num)
+      console.log(typeof num)
+
+      //2-string
+      let name = "Janavi"
+      console.log("Name:" + name)
+      console.log(typeof (name))
+
+      let city = 'Pune'
+      console.log("City:" + city)
+      console.log(typeof (city))
+
+      let dept = `IT`;
+      console.log("Department:" + dept)
+      console.log(typeof (dept))
+
+      //3-boolean
+      let student = true;
+      console.log(student)
+      console.log(typeof (student))
+      let notstudent = false;
+      console.log(notstudent)
+      console.log(typeof (notstudent))
+
+      //4-undefined
+      let maarks;
+      console.log(maarks)
+      console.log(typeof (maarks))
+
+      //5-null
+      let nuum = null;
+      console.log(nuum)
+      console.log(typeof (nuum))
+
+
+      //6-bigint
+      let nos = 12345678n;
+      console.log(nos)
+      console.log(typeof (nos))
+
+      // 6-symbol
+        let d=Symbol("id")
+        let f=Symbol("id")
+       console.log(d==f)
+       console.log(typeof(Symbol))
+
+       // non-primitive data types
+
+       //1-object
+       let astudent = {
+      'name': "janavi",
+      'course' : "Java",
+      'age':23
+      };
+      console.log(astudent)
+      console.log(astudent.name)
+      console.log(astudent.course)
+      console.log(astudent.age)
+
+        //2-array
+      let arrays=[10,20,30,40,50];
+      console.log(arrays)
+      console.log(arrays[3])
+      
+      //3-function
+      function display(){
+             console.log("hello")
+      }
+      display()
+  
+
+
+   </script>
+</body>
+
+</html>
