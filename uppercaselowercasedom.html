@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upper/Lower Case</title>
+</head>
+<body>
+    <input type="text" id="txt" placeholder="Enter Lower" onblur="Lower()">
+    <input type="text" id="txtt" placeholder="Enter Upper" onblur="Upper()">  
+</body>
+<script>
+    function Lower(){
+        let a=document.getElementById("txt")
+        a.value=a.value.toLowerCase()
+    }
+    function Upper(){
+        let a=document.getElementById("txtt")
+        a.value=a.value.toUpperCase()
+    }
+</script>
+</html>

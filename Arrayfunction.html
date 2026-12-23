@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array function</title>
+</head>
+<body>
+    <script>
+        //1 array length
+        let language=["Java","Python","JS","HTML"]
+        console.log(language)
+        console.log(language.length)
+        console.log(language[3])
+        console.log(language[0])
+        console.log(language[2])
+       console.log(language[1])
+       //2-array push
+       language.push("CSS")
+       console.log(language)
+       //3-array pop
+       language.pop()
+       console.log(language)
+       //5-array unshift
+       language.unshift("XML")
+       console.log(language)
+       //6-array shift
+       language.shift()
+       console.log(language)
+       //7-array indexOf
+      language.indexOf("HTML")
+      console.log(language.indexOf("HTML"))
+      console.log(language.indexOf("Java"))
+      //8-array includes
+      console.log(language.includes("React"))
+      console.log(language.includes("Java"))
+      //9-array slice
+      let r=language.slice(1,4)
+      console.log(r)
+      console.log(language)
+      //10-array splice
+      language.splice(1,2)//remove
+      console.log(language)
+      language.splice(1,0,"React","Angular")//add
+      console.log(language)
+      language.splice(1,2,"React","Angular")
+      console.log(language)
+      //12-array join
+      let a=language.join(" - ")
+      console.log(a)
+      //13-array concate
+      let firstname="Janavi"
+      let lastname="Kamdar"
+      let fullname=firstname.concat(lastname)
+      console.log(fullname)
+      //14-array reverse
+      console.log(language.reverse())
+      //15-array sort
+      let num=[50,10,40,20,30]
+      console.log(num.sort())
+      //15-array forEach
+      let numbers=[50,10,20,40,30]
+      num.forEach(function(name){
+        console.log(name)
+      })
+      
+
+    
+    </script>
+</body>
+</html>

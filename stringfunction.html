@@ -1,0 +1,71 @@
+      <!DOCTYPE html>
+      <html lang="en">
+      <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>String function</title>
+      </head>
+      <body>
+        <script>
+            name="double"
+            clg_name='single'
+            back=`backtick`
+
+            document.writeln(name)
+            document.writeln(clg_name)
+            document.writeln(back)
+
+            //String functions
+            //1-string length
+            document.writeln(name.length)
+            //2-string uppercase
+            document.writeln(name.toUpperCase())
+            //3-string lowercase
+            document.writeln(name.toLowerCase())
+            //4-string charAt
+            document.writeln(name.charAt(3))
+            //5-string indexOf
+            document.writeln(name.indexOf("e"))
+
+            //6-string includes
+            let msg="Welcome to technobrilliant learning solution" 
+            console.log(msg.includes("janavi"))
+            document.writeln(msg.includes("learning"))
+
+            //7-slice
+            document.writeln(msg.slice(10,21))
+            //8-replace
+            let result=msg.replace("technobrilliant","java")
+            document.writeln(result)
+            document.writeln(msg)
+
+            //9-trim
+            name="    Janavi     "
+            document.writeln(name.trim())
+            console.log(name.trim())
+            console.log(name)
+
+            //10-split
+            let language="Java,Python,Javascript,HTMl,CSS"
+            let r=language.split(",")
+            console.log(r)
+            let v=language.split()
+            console.log(v)
+            //11-concat
+            let firstname="Janavi"
+            let lastname="Kamdar"
+            let fullname=(firstname.concat(" ",lastname))
+            console.log(fullname)
+
+            //12-start with
+            let email="sss@gmail.com"
+            console.log(email.startsWith("s"))
+            console.log(email.startsWith("jj"))
+
+            //13-endsWith
+            console.log(email.endsWith("jj"))
+            console.log(email.endsWith(".com"))
+             
+        </script>
+      </body>
+      </html>

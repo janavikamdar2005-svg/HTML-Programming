@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <script>
+        //functions----- it is a block code that performs a specific task we can define a function once and call it multiple times.
+    //   //syntacx
+    //     function functionname(){
+    //     //statement
+    //    }
+
+    //example
+    function greet(){
+        alert("Hello Janavi...!!")
+        console.log("HEllo Janavi...!!")
+    }
+    greet()
+  //type 1-without parameterized
+    function addition(){
+        let a=10
+        let b=30
+        let result=a+b
+        console.log("Addition is: "+result)
+    }
+    addition()
+
+    //type 2-with parameterised
+    function Addition(a,b){
+        let result=a+b
+        console.log("Addition is:",result )      
+    }
+    Addition(10,20)
+    Addition(20,70)
+    Addition(40,20)
+
+    function Greet(str){
+        console.log("Welcome",str)
+    }
+    Greet("HEY")
+
+    //type3-Function with return values
+    function Multiplication(a,b){
+        return a*b
+    }
+    let result=Multiplication(20,30)
+    console.log("Multipication is ",result)
+
+
+    </script>
+    
+</body>
+</html>

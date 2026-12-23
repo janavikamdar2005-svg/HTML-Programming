@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Query selector</title>
+</head>
+<body>
+    <p id="title">title</p>
+    <p id="title">title1</p>
+    <p class="demo">Demo</p>
+    <p class="demo">Demo1</p> 
+</body>
+<script>
+    //query selector
+    let a= document.querySelector(".demo")
+    console.log(a)
+    //query selectorall
+    let b=document.querySelectorAll(".demo")
+    console.log(b)
+    let titles=document.querySelector("#title")
+    console.log(titles)
+    let titless=document.querySelectorAll("#title")
+    console.log(titless)
+</script>
+</html>

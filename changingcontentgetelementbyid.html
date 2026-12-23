@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changing content</title>
+</head>
+<body>
+    <p id="hello">Helloo Use inner html</p>
+    <p id="hello1">Use inner text</p>
+    <p id="hello2">Use text content</p>
+</body>
+<script>
+    //innerHTML
+    let a=document.getElementById("hello").innerHTML="<b>Welcome to Tech</b>"
+    console.log(a)
+    //innerText
+    let b=document.getElementById("hello1").innerText="Welcome to Tech"
+    console.log(b)
+    //textContent
+    let c=document.getElementById("hello2").textContent="Welcome to Tech"
+    console.log(c)
+</script>
+</html>

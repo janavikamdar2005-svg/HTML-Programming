@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM events..</title>
+</head>
+
+<body>
+    <button onclick="show()">Single click</button>
+    <button ondblclick="show()">Double click</button>
+    <button onmouseover="show()">Mouse Over</button>
+    <button onmouseout="show()">Mouse Out</button>
+    <input type="text" onkeydown="show()" placeholder="Enter the textss">
+    <input type="text" onkeyup="how()" placeholder="enter the text">
+    <input type="text" oninput="show()"placeholder="Enter values..">
+    <input type="text" onfocus="show()" placeholder="Selected">
+    <input type="text" onblur="shows()" placeholder="unselected">
+    <select onchange="show()">
+        <option value="select">Select city</option>
+        <option value="Pune">Pune</option>
+        <option value="Mumbai">Mumbai</option>
+    </select>
+    
+
+</body>
+<script>
+    //event-1single onclick
+    function show() {
+        alert("Single clicked..")
+    }
+    //event 2-double onclick
+    function show() {
+        alert("Double clicked")
+    }
+    //event3-on mouse over
+    function show() {
+        alert("On Mouse Over")
+    }
+    //event4-on mouse out
+    function show() {
+        alert("On Mouse Out")
+    }
+    //event5-key down
+    function show() {
+        console.log("Press Key down")
+    }
+    //event6-on key up 
+     function how() {
+        console.log("Press Key up")
+    }
+    //event5-onchange
+    function show(){
+        alert("Changed City")
+    }
+    //event7-oninput
+    function show(){
+        console.log("You are typing.....")
+    }
+    //event8-onfocus
+    function show(){
+        console.log("Input Selected")
+    }
+    //event9-onblur
+    function shows(){
+        console.log("Input unselected")
+    }
+    
+
+    
+
+</script>
+
+</html>

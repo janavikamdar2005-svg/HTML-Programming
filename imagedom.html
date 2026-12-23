@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM IMG</title>
+</head>
+<body>
+    <img src="images/dog.jpg.jpg" width="200px" height="200px" id="img" onmouseover="bigImg()" onmouseout="smallImg()">   
+</body>
+<script>
+    function bigImg(){
+        let a=document.getElementById("img");
+        a.style.width="500px";
+        a.style.height="200px";
+    }
+
+    function smallImg(){
+        let a=document.getElementById("img");
+        a.style.width="200px";
+        a.style.height="100px";
+    }
+
+</script>
+</html>
