@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3 id="text" onmouseover="show()" onmouseout="how()">Welcome Janavi</h3>
+</body>
+<script>
+    function show(){
+        let a=document.getElementById("text")
+        console.log("Changes heading when mouse moves over it.")
+        a.innerHTML="Mouse is over heading"
+    }
+    function how(){
+        let a=document.getElementById("text")
+        a.innerHTML="Welcome Janavi"
+    }
+</script>
+</html>

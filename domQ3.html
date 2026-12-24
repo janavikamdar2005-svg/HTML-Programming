@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Q3</title>
+</head>
+<body>
+    <p id="text" onmouseover="show()" onmouseout="how()" style="color: yellow;">Hello Janavi welcome to tech.</p>
+    
+</body>
+<script>
+    function show(){
+        let a=document.getElementById("text")
+        console.log("Changes on mouse over")
+        a.style.color="pink"
+    }
+    function how(){
+        let a=document.getElementById("text")
+        console.log("Restores on mouse out")
+        a.style.color="yellow"
+    }
+</script>
+</html>

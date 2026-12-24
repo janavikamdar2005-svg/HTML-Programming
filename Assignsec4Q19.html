@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom sec4 Q19</title>
+</head>
+<body>
+    <select id="city" onchange="show()">
+        <option value="">Selected City</option>
+        <option value="Pune">Pune</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Kolhapur">Kolhapur</option>
+        <option value="Hydrabad">Hydrabad</option>
+        <option value="Banglore">Banglore</option>
+    </select>
+    <p id="text"></p>
+    
+</body>
+<script>
+    function show(){
+        let a=document.getElementById("city")
+        let b=document.getElementById("text")
+        b.innerText=a.value
+    }
+</script>
+</html>

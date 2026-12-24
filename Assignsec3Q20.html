@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom sec4 Q20</title>
+</head>
+<body>
+    <select id="text" onchange="show()">
+        <option value="">Select Course</option>
+        <option value="Mechanical">Mechanical</option>
+        <option value="Civil">Civil</option>
+        <option value="Computer">Computer</option>
+        <option value="IT">IT</option>
+        <option value="ENTC">ENTC</option>
+    </select>
+    <p id="course"></p>
+    
+</body>
+<script>
+    function show(){
+        let a=document.getElementById("text")
+        let b=document.getElementById("course")
+        b.innerText=a.value
+    }
+</script>
+</html>

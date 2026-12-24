@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Q4</title>
+</head>
+<body>
+    <img src="image/car.jpg" width="200px" id="text" onmouseover="show()" onmouseout="how()"> 
+</body>
+<script>
+    function show(){
+        let a=document.getElementById("text")
+        console.log("changes width when mouse moves over it")
+        a.style.width="500px"
+    }
+    function how(){
+        let a=document.getElementById("text")
+        console.log("Becomes original when mouse moves out it ")
+        a.style.width="200px"
+    }
+</script>
+</html>

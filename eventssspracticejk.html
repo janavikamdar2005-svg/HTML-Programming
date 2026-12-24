@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Hello janavi..!!</h3>
+    <button id="txt" onclick="show()">Single Click</button>
+    <button id="txt" ondblclick="how()">Doble Click</button>
+    <button id="txt" onmouseover="jk()">On Mouse Over</button>
+    <button id="txt" onmouseout="ml()">On mouse out</button>
+    <input type="text" onkeydown="kl()" placeholder="Please enter a data">
+    <input type="text" onkeyup="jl()" placeholder="enter atext key up">
+    <input type="text" oninput="km()" placeholder="enter a text">
+    <input type="text" onfocus="gh()" placeholder="Selected focus">
+    <input type="text" onblur="hm()" placeholder="Unselected blur">
+    
+    <select onchange="jm()">
+        <option value="Select">Select</option>
+        <option value="Pune">Pune</option>
+        <option value="Jamner">Jamner</option>
+    </select>
+</body>
+<script>
+    //onclick
+    function show(){
+        let a=document.getElementById("txt")
+        alert("Single Click Event")
+       
+    }
+    //onbdclick
+    function how(){
+        let a=document.getElementById("txt")
+        alert("Double click Event")   
+    }
+    //onmouseover
+    function jk(){
+        let a=document.getElementById("txt")
+        alert("On Mouse Over")
+    }
+    //onmouseout
+    function ml(){
+        let a= document.getElementById("txt")
+        alert("On Mouse out")
+    }
+    //onkeydown
+    function kl(){
+        console.log("Press key down")
+    }
+    //onkeyup
+    function jl(){
+        console.log("Press key up")
+    }
+    //onchange
+    function jm(){
+        alert("City Changed")
+    }
+    //oninput
+    function km(){
+        console.log("You are typing........")
+    }
+    //onfocus
+    function gh(){
+        console.log("Selected On focus")
+    }
+    //onblur
+    function hm(){
+        console.log("Unselected on blur")
+    }
+
+</script>
+</html>

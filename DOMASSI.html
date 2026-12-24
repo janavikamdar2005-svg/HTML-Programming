@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Assignment</title>
+</head>
+<body>
+  <button id="text" onmouseover="show()" onmouseout="how()" style="background-color: aqua;">BackGround</button>
+</body>
+<script>
+        function show(){
+            let a=document.getElementById("text")
+            console.log("On mouse over color changes")
+            a.style.backgroundColor="yellow"  
+        }
+        function how(){
+           let a=document.getElementById("text")
+           console.log("On mouse out color becomes normal")
+           a.style.backgroundColor="aqua"
+        }
+    </script>
+</html>

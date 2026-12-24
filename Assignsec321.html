@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom sec3 Q21</title>
+</head>
+<body>
+    <input type="text" id="text" oninput="show()">
+    <p id="result"></p>
+</body>
+<script>
+    function show(){
+        let a=document.getElementById("text")
+        let b=document.getElementById("result")
+        b.innerText=a.value
+
+    }
+</script>
+</html>

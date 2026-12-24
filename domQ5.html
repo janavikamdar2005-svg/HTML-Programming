@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Q5</title>
+</head>
+<body>
+    <div id="text" onmouseover="show()" onmouseout="how()" style="text-align: center; color: palevioletred; background: purple;">Initial Mouse is outside
+    </div>   
+</body>
+<script>
+    function show(){
+        let a=document.getElementById("text")
+        console.log("Displays when mouse moves over it")
+        a.innerHTML="Mouse Entered"
+    }
+    function how(){
+        let a=document.getElementById("text")
+        console.log("original displays when mouse moves out")
+        a.innerHTML="Mouse left"
+    }
+</script>
+</html>
